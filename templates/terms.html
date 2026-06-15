@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+
+{% block title %}Spendly — Terms and Conditions{% endblock %}
+
+{% block content %}
+<style>
+    .terms {
+        max-width: 800px;
+        margin: 2rem auto;
+        padding: 2rem;
+        background: white;
+        border-radius: 1rem;
+        box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.04);
+    }
+    .terms h1, .terms h2 {
+        color: #1e293b;
+    }
+    .terms p {
+        color: #475569;
+        line-height: 1.6;
+    }
+    .terms a {
+        color: #4f46e5;
+        text-decoration: underline;
+    }
+    .terms a:hover {
+        text-decoration: none;
+    }
+</style>
+
+<section class="terms">
+    <div class="terms-inner">
+        <h1>Terms and Conditions</h1>
+        <p><strong>Last updated:</strong> June 15, 2026</p>
+
+        <h2>1. Acceptance of Terms</h2>
+        <p>By accessing or using Spendly ("the Service"), you agree to be bound by these Terms and Conditions ("Terms"). If you do not agree to these Terms, please do not use the Service.</p>
+
+        <h2>2. Use of Service</h2>
+        <p>You may use the Service for personal, non-commercial purposes only. You agree not to reproduce, duplicate, copy, sell, resell, or exploit any portion of the Service without express written permission.</p>
+
+        <h2>3. User Data</h2>
+        <p>We collect certain information you provide directly (such as email, password, and expense data) to provide and improve the Service. We do not sell your personal data to third parties. For more details, see our Privacy Policy.</p>
+
+        <h2>4. Limitations of Liability</h2>
+        <p>To the maximum extent permitted by law, Spendly shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from your use of or inability to use the Service.</p>
+
+        <h2>5. Changes to Terms</h2>
+        <p>We reserve the right to modify or replace these Terms at any time. If a revision is material, we will provide at least 30 days' notice before any new terms take effect. Continued use of the Service after such modifications constitutes your acceptance of the new Terms.</p>
+
+        <h2>6. Contact Information</h2>
+        <p>If you have any questions about these Terms, please contact us at <a href="mailto:support@spendly.app">support@spendly.app</a>.</p>
+    </div>
+</section>
+{% endblock %}
